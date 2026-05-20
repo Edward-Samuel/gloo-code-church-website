@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Support Grace Community Church through online giving. Your generosity makes a difference.">
+  <title>Giving — Grace Community Church</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ====== Header ====== -->
+  <header class="site-header">
+    <div class="header-top">
+      <div class="container header-top__inner">
+        <span>📍 123 Faith Avenue, Springfield, IL 62701</span>
+        <span>📞 (555) 123-4567</span>
+        <span>✉️ <a href="mailto:info@gracecommunitychurch.org">info@gracecommunitychurch.org</a></span>
+      </div>
+    </div>
+    <div class="container nav-wrapper">
+      <a href="index.html" class="site-logo" aria-label="Grace Community Church — Home">
+        <span class="site-logo__icon" aria-hidden="true">✝</span>
+        <span class="site-logo__text">Grace Community<small>Church</small></span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="main-nav">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+      <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+        <ul class="main-nav__list">
+          <li><a href="index.html" class="main-nav__link">Home</a></li>
+          <li><a href="about.html" class="main-nav__link">About</a></li>
+          <li><a href="ministries.html" class="main-nav__link">Ministries</a></li>
+          <li><a href="sermons.html" class="main-nav__link">Sermons</a></li>
+          <li><a href="events.html" class="main-nav__link">Events</a></li>
+          <li><a href="giving.html" class="main-nav__link main-nav__link--active">Giving</a></li>
+          <li><a href="contact.html" class="main-nav__link">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-overlay" aria-hidden="true"></div>
+    </div>
+  </header>
+
+  <!-- ====== Main Content ====== -->
+  <main id="main-content">
+
+    <!-- Page Hero -->
+    <section class="hero hero--page">
+      <div class="container hero__content">
+        <div class="hero__icon" aria-hidden="true">💝</div>
+        <h1>Online Giving</h1>
+        <p class="hero__subtitle">Your generosity helps us share the love of Christ, support missions, and serve our community.</p>
+      </div>
+    </section>
+
+    <!-- Giving Scripture -->
+    <section class="section" aria-labelledby="giving-scripture-heading">
+      <div class="container">
+        <blockquote class="mission-statement animate-on-scroll">
+          "Each of you should give what you have decided in your heart to give, not reluctantly or under compulsion, for God loves a cheerful giver." — 2 Corinthians 9:7
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- Select Amount -->
+    <section class="section section--alt" aria-labelledby="select-amount-heading">
+      <div class="container">
+        <h2 id="select-amount-heading" class="section-title">Select an Amount</h2>
+        <p class="section-subtitle">Choose a suggested amount below, or enter a custom amount.</p>
+
+        <div class="giving-amounts" role="group" aria-label="Suggested giving amounts">
+          <button class="giving-amount" role="button" aria-pressed="false">
+            <span class="giving-amount__value">$25</span>
+          </button>
+          <button class="giving-amount" role="button" aria-pressed="false">
+            <span class="giving-amount__value">$50</span>
+          </button>
+          <button class="giving-amount" role="button" aria-pressed="false">
+            <span class="giving-amount__value">$100</span>
+          </button>
+          <button class="giving-amount" role="button" aria-pressed="false">
+            <span class="giving-amount__value">$250</span>
+          </button>
+          <button class="giving-amount" role="button" aria-pressed="false">
+            <span class="giving-amount__value">$500</span>
+          </button>
+          <button class="giving-amount" role="button" aria-pressed="false">
+            <span class="giving-amount__value">Other</span>
+          </button>
+        </div>
+
+        <div class="contact-form" style="max-width:500px;margin:0 auto;">
+          <form onsubmit="event.preventDefault();" aria-label="Custom giving amount form">
+            <div class="form-group">
+              <label for="custom-amount">Custom Amount ($)</label>
+              <input type="number" id="custom-amount" name="custom-amount" min="1" step="0.01" placeholder="Enter amount">
+            </div>
+            <div class="form-group">
+              <label for="giving-type">Giving Type</label>
+              <select id="giving-type" name="giving-type">
+                <option value="tithe">Tithe</option>
+                <option value="offering">General Offering</option>
+                <option value="missions">Missions</option>
+                <option value="building">Building Fund</option>
+                <option value="benevolence">Benevolence</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="giving-frequency">Frequency</label>
+              <select id="giving-frequency" name="giving-frequency">
+                <option value="one-time">One-Time</option>
+                <option value="weekly">Weekly</option>
+                <option value="biweekly">Bi-Weekly</option>
+                <option value="monthly">Monthly</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn--primary form-submit" disabled>Continue to Payment</button>
+            <p class="form-notice">⚠️ This is a static placeholder. No payment will be processed. In a live deployment, this would connect to a secure giving platform (e.g., Tithe.ly, Pushpay).</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ways to Give -->
+    <section class="section" aria-labelledby="ways-to-give-heading">
+      <div class="container">
+        <h2 id="ways-to-give-heading" class="section-title">Ways to Give</h2>
+        <p class="section-subtitle">There are several convenient ways to support Grace Community Church.</p>
+        <div class="giving-ways">
+          <div class="giving-way animate-on-scroll">
+            <div class="giving-way__icon" aria-hidden="true">💻</div>
+            <h3 class="giving-way__title">Online</h3>
+            <p class="giving-way__text">Give securely through this page using a debit card, credit card, or bank transfer. Set up recurring gifts for convenience.</p>
+          </div>
+          <div class="giving-way animate-on-scroll">
+            <div class="giving-way__icon" aria-hidden="true">📱</div>
+            <h3 class="giving-way__title">Mobile App</h3>
+            <p class="giving-way__text">Download the church giving app (coming soon) for quick, one-tap giving from your smartphone.</p>
+          </div>
+          <div class="giving-way animate-on-scroll">
+            <div class="giving-way__icon" aria-hidden="true">✉️</div>
+            <h3 class="giving-way__title">By Mail</h3>
+            <p class="giving-way__text">Send a check payable to "Grace Community Church" to:<br>123 Faith Avenue, Springfield, IL 62701</p>
+          </div>
+          <div class="giving-way animate-on-scroll">
+            <div class="giving-way__icon" aria-hidden="true">⛪</div>
+            <h3 class="giving-way__title">In Person</h3>
+            <p class="giving-way__text">Drop your gift in the offering boxes located at the sanctuary exits during any worship service.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Impact -->
+    <section class="section section--alt" aria-labelledby="impact-heading">
+      <div class="container">
+        <h2 id="impact-heading" class="section-title">Your Impact</h2>
+        <p class="section-subtitle">Here's how your giving makes a difference.</p>
+        <div class="beliefs-grid">
+          <div class="belief-card animate-on-scroll">
+            <div class="belief-card__icon" aria-hidden="true">🍽️</div>
+            <h3 class="belief-card__title">Feeding Families</h3>
+            <p class="belief-card__text">Your gifts help provide monthly food boxes to over 50 families in our community.</p>
+          </div>
+          <div class="belief-card animate-on-scroll">
+            <div class="belief-card__icon" aria-hidden="true">🌍</div>
+            <h3 class="belief-card__title">Global Missions</h3>
+            <p class="belief-card__text">We support 12 missionary families and organizations in 8 countries around the world.</p>
+          </div>
+          <div class="belief-card animate-on-scroll">
+            <div class="belief-card__icon" aria-hidden="true">👦</div>
+            <h3 class="belief-card__title">Children &amp; Youth</h3>
+            <p class="belief-card__text">Over 150 children and teens are reached weekly through our ministries and programs.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tax Info -->
+    <section class="section" aria-labelledby="tax-heading">
+      <div class="container text-center">
+        <h2 id="tax-heading" class="section-title">Tax-Deductible Giving</h2>
+        <p style="max-width:600px;margin:0 auto;color:var(--color-text-light);">
+          Grace Community Church is a 501(c)(3) nonprofit organization. All gifts are tax-deductible to the extent allowed by law. You will receive a year-end giving statement for your records. If you have questions about your giving history, please contact the church office.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ====== Footer ====== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-section">
+          <h3 class="footer-section__title">Grace Community Church</h3>
+          <p>A welcoming community of faith in the heart of Springfield. We exist to glorify God, make disciples, and love our neighbors.</p>
+        </div>
+        <div class="footer-section">
+          <h3 class="footer-section__title">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="ministries.html">Ministries</a></li>
+            <li><a href="sermons.html">Sermons</a></li>
+            <li><a href="events.html">Events</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h3 class="footer-section__title">Connect</h3>
+          <ul class="footer-links">
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="giving.html">Online Giving</a></li>
+            <li><a href="#">Prayer Requests</a></li>
+            <li><a href="#">Volunteer</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h3 class="footer-section__title">Service Times</h3>
+          <ul class="footer-links">
+            <li>Sunday: 9:00 AM &amp; 11:00 AM</li>
+            <li>Wednesday: 6:30 PM</li>
+            <li>Friday: 7:00 PM</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span class="current-year">2026</span> Grace Community Church. All rights reserved.</span>
+        <div class="footer-social" aria-label="Social media links">
+          <a href="#" aria-label="Facebook">📘</a>
+          <a href="#" aria-label="Instagram">📷</a>
+          <a href="#" aria-label="YouTube">▶️</a>
+          <a href="#" aria-label="Twitter">🐦</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="scroll-top" aria-label="Scroll to top">↑</button>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
